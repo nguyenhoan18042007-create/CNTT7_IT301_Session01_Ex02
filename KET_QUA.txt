@@ -1,0 +1,6 @@
+Tổng doanh thu: (2519000, 7)
+Đơn từ 500.000đ: (3, 10)
+1.000 đơn, tổng doanh thu: 1002 bước
+1.000 đơn nhỏ, đếm đơn lớn: 1002 bước
+1.000 đơn lớn, đếm đơn lớn: 2002 bước
+Big-O: {'total_revenue': 'O(n)', 'count_big_orders': 'O(n)'}
